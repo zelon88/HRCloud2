@@ -1,10 +1,5 @@
-Follow the early development of **HRCloud3** on the official [HRCloud3 Github Repo](https://github.com/zelon88/HRCloud3)!!!
-
------------------------------------------------
-**[SLACK TEAM!](https://join.slack.com/t/honestrepair/shared_invite/zt-15jd9y01x-5tPNbaWwui4rJ~WsKqjZsg)**
-
------------------------------------------------
-**[YOUTUBE CHANNEL!](https://www.youtube.com/playlist?list=PLVbKN4o8V_4OSXI0SGGBMxRvXTZJT3YM_)**
+# **HRCloud3** is under Active Development!
+Please check out the **[HRCloud3 Github Repo](https://github.com/zelon88/HRCloud3)**
 
 -----------------------------------------------
 **[WIKI DOCUMENTATION!](https://github.com/zelon88/HRCloud2/wiki)**
