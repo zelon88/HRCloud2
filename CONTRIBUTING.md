@@ -1,3 +1,5 @@
+**HRCloud2 is end of life.** HonestRepair no longer maintains it, & reviews pull requests here only as a steward, for a time. See README.md & .github/SECURITY.md.
+
 This document provides guidelines for contributing to the HRCloud2 project.
 
 --MOST NEEDED--

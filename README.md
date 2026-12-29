@@ -1,5 +1,15 @@
-# **HRCloud3** is under Active Development!
-Please check out the **[HRCloud3 Github Repo](https://github.com/zelon88/HRCloud3)**
+# HRCloud2 is end of life
+
+**HonestRepair no longer maintains HRCloud2, & will not fix it, security flaws included.** Its last version, v3.5.3, has security flaws that will not be fixed.
+
+**If you run HRCloud2:**
+- Let nobody sign in to it whom you would not trust with the server itself.
+- Keep it out of reach of the internet.
+- Move to **[HRCloud3](https://github.com/zelon88/HRCloud3)**, its successor, as soon as you can.
+
+**HRCloud2 is a gift to the community.** It is GPLv3, so anyone may fork it, fix it & run it. HonestRepair would like it to find a home in the community. Until it does, & no later than June 30, 2027, the maintainer reviews pull requests here, as a steward & not as a maintainer. Nothing is promised, & a security fix is read line by line before it is merged.
+
+How to report a flaw, & what happens to a report: **[SECURITY.md](.github/SECURITY.md)**.
 
 -----------------------------------------------
 **[WIKI DOCUMENTATION!](https://github.com/zelon88/HRCloud2/wiki)**
