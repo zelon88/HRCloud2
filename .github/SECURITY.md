@@ -18,6 +18,7 @@ Report it privately: [open a private report](https://github.com/zelon88/HRCloud2
 Each published flaw is listed here.
 
 - [#36](https://github.com/zelon88/HRCloud2/issues/36): files in a user's *Shared* folder can be reached without signing in.
+- The third-party code it bundles, such as the WordPress it installs & jQuery 3.1.0, is years old, & has published flaws of its own.
 
 Until a flaw is published, assume HRCloud2 is unsafe for anyone you would not trust with the server, & keep it out of reach of the internet.
 
